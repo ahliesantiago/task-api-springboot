@@ -1,0 +1,1 @@
+Basic Task Management app using Java-based REST APIs, built with Spring Boot, Spring Data JPA, PostgreSQL, and Docker.
