@@ -20,7 +20,7 @@ public class TaskController {
     }
 
     @PostMapping
-    public void storeTask() {
-
+    public void addTask(@RequestBody Task task) {
+        taskService.storeTask(task);
     }
 }

@@ -17,4 +17,8 @@ public class TaskService {
         return taskRepository.findAll();
     }
 
+    public void storeTask(Task task) {
+        taskRepository.save(task);
+    }
+
 }
