@@ -17,6 +17,12 @@ public class TaskService {
         return taskRepository.findAll();
     }
 
+    public Task getTaskById(Long id) {
+        return taskRepository
+            .findById(id)
+            .orElseThrow(() -> new NullPointerException("Task with ID " + id + " not found"));
+    }
+
     public void storeTask(Task task) {
         taskRepository.save(task);
     }

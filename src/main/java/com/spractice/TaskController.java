@@ -23,4 +23,9 @@ public class TaskController {
     public void addTask(@RequestBody Task task) {
         taskService.storeTask(task);
     }
+
+    @GetMapping("{id}")
+    public Task getTaskById(@PathVariable Long id) {
+        return taskService.getTaskById(id);
+    }
 }
